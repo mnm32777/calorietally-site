@@ -1,0 +1,19 @@
+# This repo deploys ateright.com on every push, so only the site's own
+# kinds of files are tracked: anything else dropped in here (a backup, a
+# key, a draft, an editor file) stays out of git and off the web.
+*
+!*/
+!.gitignore
+!_headers
+!_redirects
+!*.html
+!*.css
+!*.js
+!*.png
+!*.jpg
+!*.jpeg
+!*.webp
+!*.svg
+!*.ico
+!*.pdf
+!.well-known/security.txt

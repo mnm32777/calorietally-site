@@ -4,5 +4,11 @@
 # is same-origin. Inline styles stay allowed; there are no inline scripts.
 /*
   Content-Security-Policy: default-src 'self'; script-src 'self' https://ateright.com/cdn-cgi/; connect-src https://api.ateright.com; img-src 'self' data:; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'
-  Strict-Transport-Security: max-age=31536000
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
   X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()
+
+/.well-known/security.txt
+  Content-Type: text/plain; charset=utf-8
